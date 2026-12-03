@@ -1,0 +1,27 @@
+{
+    "name": "com.realdegrees.tilebreak",
+    "version": "0.1.0",
+    "displayName": "Tilebreak",
+    "description": "Anti-tiling for URP terrain: hex tiling or noise-picked variants break the repetition of every layer, with a larger macro scale mixed over the distance. A shader library for your own terrain shaders and a Terrain Lit shader that uses it.",
+    "unity": "6000.3",
+    "dependencies": {
+        "com.unity.render-pipelines.universal": "17.3.0"
+    },
+    "keywords": [
+        "urp",
+        "terrain",
+        "tiling",
+        "hex",
+        "shader"
+    ],
+    "author": {
+        "name": "realdegrees",
+        "url": "https://github.com/realdegrees"
+    },
+    "license": "MIT",
+    "documentationUrl": "https://github.com/realdegrees/tilebreak#readme",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/realdegrees/tilebreak.git"
+    }
+}
